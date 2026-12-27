@@ -43,7 +43,7 @@ To contribute, read [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerabilit
 Clone the repository:
 
 ```bash
-git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill
+git clone https://github.com/kc46x/security-audit-skill.git ~/src/security-audit-skill
 ```
 
 Copy the skill directory into the skills directory of your harness. Copy it, with links resolved, rather than linking to the clone: a skill that changes during an audit mixes two versions (`plan-units.cjs` warns about a symlink or uncommitted changes).
